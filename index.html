@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS - Smart Home & Tech Furniture Retailer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        .furniture-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+        .furniture-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15) !important;
+        }
+        .img-wrapper {
+            overflow: hidden;
+            height: 240px;
+        }
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .furniture-card:hover .img-wrapper img {
+            transform: scale(1.08);
+        }
+        .carousel-item img {
+            height: 520px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold tracking-wide text-warning fs-4" href="index.html">
+                <i class="bi bi-cpu-fill me-2"></i>NEXUS SMART HOME
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Retail Store</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="designs.html">Home Designs & Costing</a>
+                    </li>
+                        <li class="nav-item">
+                        <a class="nav-link active" href="#container" >content</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3500">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Smart Living Room Showcase">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-4 text-start max-w-50">
+                    <span class="badge bg-warning text-dark mb-2">New Arrival 2026</span>
+                    <h2 class="fw-bold text-white">Interactive Tech Furniture Showcase</h2>
+                    <p class="mb-0">Experience automated recliners, invisible wireless charging tables, and mood lighting built directly into modern wood crafted furniture.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Smart Sofa & Tech Seating">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-4 text-start">
+                    <span class="badge bg-info text-dark mb-2">Ergonomics & Tech</span>
+                    <h2 class="fw-bold text-white">Smart Modular Comfort Systems</h2>
+                    <p class="mb-0">Control lumbar support, heating, and built-in Bluetooth audio directly from your smartphone or tablet touchpanel.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Tech Bedroom Furniture">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-4 text-start">
+                    <span class="badge bg-success mb-2">Sleep Intelligence</span>
+                    <h2 class="fw-bold text-white">AI Sleep Tracking Bed Frames</h2>
+                    <p class="mb-0">Motorized inclination, ambient footwell lighting, and snore-detection anti-gravity mattress positions.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=80" class="d-block w-100" alt="Smart Home Office Desk">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-4 text-start">
+                    <span class="badge bg-danger mb-2">Workspace Automation</span>
+                    <h2 class="fw-bold text-white">Motorized Height-Adjustable Workstations</h2>
+                    <p class="mb-0">Integrated cable management, touch LED memory presets, and under-desk ambient climate controls.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <main class="container my-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold display-6">Featured Smart Home Furniture</h2>
+            <p class="text-muted fs-5">Retail Collection combining high-end interior craftsmanship with embedded home technology.</p>
+            <div class="mx-auto bg-warning" style="height: 3px; width: 80px;"></div>
+        </div>
+            <div class="row g-4 justify-content-center">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow-sm furniture-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80" alt="Smart Motion Sectional Sofa">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-secondary">Living Room</span>
+                            <span class="fw-bold text-success fs-5">₹2,499</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Smart Motion Sectional Sofa</h5>
+                        <p class="card-text text-muted small flex-grow-1">
+                            Features dual power recliners with USB-C fast charging, integrated cooling cup holders, hideaway storage, and touch-sensitive lumbar heating controls.
+                        </p>
+                        <hr class="text-muted opacity-25">
+                        <button class="btn btn-dark w-100 fw-semibold"><i class="bi bi-cart-plus me-2"></i>View Retail Specs</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow-sm furniture-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=600&q=80" alt="Smart Wireless Charging Coffee Table">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-secondary">Living Room</span>
+                            <span class="fw-bold text-success fs-5">₹1899</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Qi-Charging Smart Coffee Table</h5>
+                        <p class="card-text text-muted small flex-grow-1">
+                            Crafted walnut wood surface featuring hidden multi-device wireless charging pads, built-in refrigerated beverage drawer, and Bluetooth surround sound speakers.
+                        </p>
+                        <hr class="text-muted opacity-25">
+                        <button class="btn btn-dark w-100 fw-semibold"><i class="bi bi-cart-plus me-2"></i>View Retail Specs</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow-sm furniture-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=600&q=80" alt="Adjustable Smart Bed Frame">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-secondary">Bedroom</span>
+                            <span class="fw-bold text-success fs-5">₹3,200</span>
+                        </div>
+                        <h5 class="card-title fw-bold">AI Motorized Smart Bed Frame</h5>
+                        <p class="card-text text-muted small flex-grow-1">
+                            Includes dual-zone zero-gravity positioning, automatic anti-snore inclination, under-bed motion sensor nightlights, and integrated sleep cycle diagnostics.
+                        </p>
+                        <hr class="text-muted opacity-25">
+                        <button class="btn btn-dark w-100 fw-semibold"><i class="bi bi-cart-plus me-2"></i>View Retail Specs</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow-sm furniture-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=80" alt="Motorized Ergonomic Standing Desk">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-secondary">Office</span>
+                            <span class="fw-bold text-success fs-5">₹1,150</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Smart Ergonomic Standing Desk</h5>
+                        <p class="card-text text-muted small flex-grow-1">
+                            Dual-motor silent height adjustment with digital memory keypads, built-in cable management tray, magnetic desk organizer, and OLED health reminder display.
+                        </p>
+                        <hr class="text-muted opacity-25">
+                        <button class="btn btn-dark w-100 fw-semibold"><i class="bi bi-cart-plus me-2"></i>View Retail Specs</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow-sm furniture-card">
+                    <div class="img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80" alt="Smart LED Media Console">
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-secondary">Entertainment</span>
+                            <span class="fw-bold text-success fs-5">₹1,450</span>
+                        </div>
+                        <h5 class="card-title fw-bold">Smart Ambient Entertainment Console</h5>
+                        <p class="card-text text-muted small flex-grow-1">
+                            Modern wood TV credenza equipped with addressable RGB backlighting syncable to TV media, acoustic fabric speaker panels, and smart ventilation fan kits.
+                        </p>
+                        <hr class="text-muted opacity-25">
+                        <button class="btn btn-dark w-100 fw-semibold"><i class="bi bi-cart-plus me-2"></i>View Retail Specs</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer class="bg-light text-dark pt-5 pb-4 mt-5 border-top border-warning border-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-warning fw-bold mb-3"><i class="bi bi-cpu-fill me-2"></i>NEXUS Smart Living Retail</h5>
+                    <p class="text-muted small leading-relaxed">
+                        NEXUS is an authorized premium retailer of smart home automation systems, IoT hardware, and technology-embedded modern furniture. We bridge the gap between interior design and home technology with full delivery and installation support.
+                    </p>
+                    <p class="text-muted small mb-0">
+                        <strong>Manger </strong>: Prasanna kumar
+                </p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-white mb-3 text-uppercase tracking-wider">Contact Store</h6>
+                    <ul class="list-unstyled text-muted small">
+                        <li class="mb-2"></i><strong>Phone:</strong>8124600535</li>
+                        <li class="mb-2"></i><strong>Email:</strong> smarthome@gmail.com</li>
+                        <li class="mb-2"></i><strong>Address:</strong> Building 4, Innovation Park, Tech Plaza, Bangalore 51004</li>
+                        <li class="mb-2"></i><strong>Website:</strong> www.nexus-smarthome.com</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold text-white mb-3 text-uppercase tracking-wider">Store Hours & Service</h6>
+                    <ul class="list-unstyled text-muted small">
+                        <li class="mb-2"></i><strong>Mon - Fri:</strong> 9:00 AM - 8:00 PM</li>
+                        <li class="mb-2"></i><strong>Saturday:</strong> 10:00 AM - 6:00 PM</li>
+                        <li class="mb-2"></i><strong>Sunday:</strong> 11:00 AM - 5:00 PM</li>
+                        <li class="mb-2"></i>2-Year Retail Warranty Included</li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold text-white mb-3 text-uppercase tracking-wider">Services</h6>
+                    <ul class="list-unstyled text-muted small">
+                        <li class="mb-2"><a href="index.html" class="text-muted text-decoration-none hover-warning">Retail Products</a></li>
+                        <li class="mb-2"><a href="designs.html" class="text-muted text-decoration-none hover-warning">Design Packages</a></li>
+                        <li class="mb-2"><a href="designs.html" class="text-muted text-decoration-none hover-warning">Cost Estimation</a></li>
+                        <li class="mb-2"><span class="text-muted">In-Store Demo</span></li>
+                        <li class="mb-2"><span class="text-muted">Home Setup Support</span></li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
